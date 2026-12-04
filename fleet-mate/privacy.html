@@ -21,7 +21,7 @@
     </header>
 
     <h1>Privacy Policy</h1>
-    <p class="tagline muted">Last updated: October 25, 2026</p>
+    <p class="tagline muted">Last updated: December 4, 2026</p>
 
     <p>This policy explains what information Fleet Mate ("the app") collects, how it's used, and who it's shared with. It applies to the Fleet Mate iOS app, the Fleet Mate web app, and the backend they share.</p>
 
@@ -35,6 +35,7 @@
       <li>Files and web links you save to a vehicle's Reference Library</li>
       <li>Vehicle history you record, such as past owners and restorations</li>
       <li>Messages you send to the Fleet Mate assistant</li>
+      <li>Your garage's Gemini API key, if you add one (see Google Gemini below)</li>
     </ul>
     <p>Some documents you upload contain information about other people. A vehicle history report, for example, lists the city and state of each earlier owner. Fleet Mate stores what's in the document so you can keep it with the vehicle's records.</p>
     <p>We don't collect location data, contacts, or any information you don't directly enter, upload, or send to the app.</p>
@@ -50,10 +51,14 @@
     <ul>
       <li>Upload or email a document. Gemini reads it to identify what it is and pull out the details: dates, line items, readings, fluid specs, owners, and so on. You review the result before it's saved.</li>
       <li>Add a file or link to the Reference Library. Gemini reads it once to write a short summary.</li>
-      <li>Translate a Reference Library document. Gemini reads it page by page into English.</li>
+      <li>Translate a Reference Library document, or scan pages from a repair manual on your phone. Gemini reads the pages into English text.</li>
+      <li>Scan a receipt, odometer, or tire sidewall with your phone. Gemini reads the photo.</li>
       <li>Download a vehicle report. Gemini writes the short summary at the top from the vehicle's records.</li>
       <li>Use the Fleet Mate assistant. Your message and the relevant vehicle's records (service history, intervals, parts, fuel, history, and saved reference summaries) are sent with it. The assistant may also use Google Search or open a saved link to answer.</li>
     </ul>
+    <p><strong>Your own API key.</strong> Each garage uses its own Gemini API key, which a garage owner creates in Google AI Studio and adds on the web app's Admin page. Requests for your garage are sent to Google with that key, so Google processes them under the terms that apply to the key's Google account, and bills any usage to that account. Garages set up before December 2026 may instead use a key we provide; a garage owner can see which applies on the Admin page, and adding your own key switches your garage to it.</p>
+    <p><strong>Google's free tier.</strong> If your key is on Google's free (unpaid) tier, Google's terms allow Google to use what's sent to improve its products, and human reviewers may read it. If billing is turned on for the key, Google doesn't use it that way. Don't send anything you wouldn't want reviewed on a free-tier key.</p>
+    <p><strong>How we handle the key.</strong> We store your key encrypted, use it only to make Gemini requests for your garage, and never display it in full again; the app shows only its last four characters. A garage owner can replace or remove it at any time. Removing it deletes it from the app's database; database backups made before then, which hold the key only in encrypted form, are kept only for disaster recovery. You can also revoke the key in Google AI Studio at any time, which stops it working everywhere.</p>
     <p>This processing is subject to <a href="https://ai.google.dev/gemini-api/terms" target="_blank" rel="noopener">Google's Gemini API terms</a> and privacy practices. Your uploaded files stay stored on our infrastructure; Gemini receives them only to process the request.</p>
 
     <h3>SendGrid (email)</h3>
@@ -72,7 +77,7 @@
     <p>Your data is retained for as long as your account is active. You can permanently delete a vehicle and all of its records yourself from the web app's Admin page. To delete your whole account and all associated data, email <a href="mailto:apps@hunacenterprises.com">apps@hunacenterprises.com</a>. We'll confirm once it's been removed.</p>
 
     <h2>Security</h2>
-    <p>We take reasonable technical measures to protect your data, including encrypted connections between the apps and our backend. No method of storage or transmission is completely secure, and we can't guarantee absolute security.</p>
+    <p>We take reasonable technical measures to protect your data, including encrypted connections between the apps and our backend, and encrypting any Gemini API key you add. No method of storage or transmission is completely secure, and we can't guarantee absolute security.</p>
 
     <h2>Children's privacy</h2>
     <p>Fleet Mate is not directed at children under 13, and we do not knowingly collect information from them.</p>
