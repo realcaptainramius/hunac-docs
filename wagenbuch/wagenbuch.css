@@ -1,0 +1,33 @@
+/* Landing page only; support and privacy use the shared styles.css. */
+:root { --accent: #a9541f; --band: #14202e; }
+@media (prefers-color-scheme: dark) { :root { --accent: #e08a4c; } }
+.wrap.wide { max-width: 1080px; }
+.hero { text-align: center; margin: 1rem auto 2.5rem; max-width: 760px; }
+.hero h1 { font-size: clamp(2.1rem, 6vw, 3.4rem); line-height: 1.1; letter-spacing: -0.02em; margin: 0 0 1rem; text-wrap: balance; }
+.hero .lead { font-size: 1.15rem; color: var(--muted); margin-bottom: 1.5rem; text-wrap: pretty; }
+.hero .status { display: inline-block; border: 1px solid var(--border); background: var(--card); border-radius: 999px; padding: 0.45rem 1.1rem; margin: 0; font-size: 0.95rem; }
+.name-note { font-size: 0.95rem; color: var(--muted); margin: 0 0 1rem; }
+.feature { display: grid; grid-template-columns: 5fr 7fr; gap: 3rem; align-items: center; margin: 5rem 0; }
+.feature.flip { grid-template-columns: 7fr 5fr; }
+.feature.flip .copy { order: 2; }
+.feature h2 { font-size: 1.75rem; line-height: 1.2; margin: 0 0 0.75rem; text-wrap: balance; }
+.feature p { margin: 0 0 0.75rem; }
+.feature img { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border); box-shadow: 0 8px 28px rgba(0,0,0,0.18); }
+.feature img.tall { max-width: 400px; margin: 0 auto; }
+.more { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem 2.5rem; margin: 1.5rem 0 4rem; }
+.more h3 { margin: 0 0 0.35rem; }
+.more p { margin: 0; color: var(--muted); }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; }
+.pair .card { margin: 0; }
+@media (max-width: 800px) {
+  .feature, .feature.flip { grid-template-columns: 1fr; gap: 1.5rem; margin: 3.5rem 0; }
+  .feature.flip .copy { order: 0; }
+  .more { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 560px) {
+  header.site { flex-wrap: wrap; }
+  header.site nav.top { margin-left: 0 !important; width: 100%; }
+  header.site nav.top a { margin: 0 1rem 0 0; }
+  .hero .status { border-radius: 12px; }
+  .more, .pair { grid-template-columns: 1fr; }
+}

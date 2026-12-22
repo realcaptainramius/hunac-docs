@@ -4,7 +4,7 @@ Shared public docs site for Hunac Enterprises apps — support and privacy
 policy pages required for App Store Connect. Plain static HTML, no build
 step, one page per app under its own folder:
 
-- `/fleet-mate/` — Fleet Mate (VMT)
+- `/wagenbuch/` — Wagenbuch (VMT; formerly Fleet Mate, old links redirect via `_redirects`)
 - `/verbos/` — verbOS
 
 Add a new folder the same way for any future app.
