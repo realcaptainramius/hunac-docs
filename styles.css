@@ -101,6 +101,12 @@ h1 {
   margin-bottom: 2rem;
 }
 
+.status {
+  border-left: 3px solid var(--accent);
+  padding-left: 0.9rem;
+  margin: 0 0 2rem;
+}
+
 .lead {
   color: var(--fg);
   margin-top: 0;
