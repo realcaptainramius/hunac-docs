@@ -7,6 +7,7 @@
 .hero .lead { font-size: 1.15rem; color: var(--muted); margin-bottom: 1.5rem; text-wrap: pretty; }
 .hero .status { display: inline-block; border: 1px solid var(--border); background: var(--card); border-radius: 999px; padding: 0.45rem 1.1rem; margin: 0; font-size: 0.95rem; }
 .name-note { font-size: 0.95rem; color: var(--muted); margin: 0 0 1rem; }
+.videos { text-align: center; margin: 0; }
 .feature { display: grid; grid-template-columns: 5fr 7fr; gap: 3rem; align-items: center; margin: 5rem 0; }
 .feature.flip { grid-template-columns: 7fr 5fr; }
 .feature.flip .copy { order: 2; }
