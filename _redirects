@@ -1,2 +1,6 @@
-/fleet-mate /wagenbuch/ 301
+/wagenbuch https://wagenbuch.com/ 301
+/wagenbuch/ https://wagenbuch.com/ 301
+/wagenbuch/index.html https://wagenbuch.com/ 301
+/fleet-mate https://wagenbuch.com/ 301
+/fleet-mate/ https://wagenbuch.com/ 301
 /fleet-mate/* /wagenbuch/:splat 301
